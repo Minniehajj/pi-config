@@ -1,0 +1,22 @@
+{
+  "name": "minniehajj-pi-config",
+  "private": false,
+  "version": "0.1.0",
+  "description": "Public-safe backup of Minniehajj pi configuration resources.",
+  "keywords": [
+    "pi-package",
+    "pi-config"
+  ],
+  "license": "MIT",
+  "pi": {
+    "extensions": [
+      "extensions"
+    ],
+    "skills": [
+      "skills"
+    ],
+    "themes": [
+      "themes"
+    ]
+  }
+}

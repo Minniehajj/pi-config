@@ -1,0 +1,93 @@
+{
+  "$schema": "https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "starship-mocha",
+  "vars": {
+    "bg": "#11111b",
+    "panel": "#181825",
+    "surface": "#1e1e2e",
+    "surfaceRaised": "#313244",
+    "border": "#45475a",
+    "borderMuted": "#313244",
+    "text": "#cdd6f4",
+    "muted": "#9399b2",
+    "dim": "#6c7086",
+
+    "promptBlue": "#89b4fa",
+    "promptCyan": "#89dceb",
+    "promptGreen": "#a6e3a1",
+    "promptYellow": "#f9e2af",
+    "promptOrange": "#fab387",
+    "promptRed": "#f38ba8",
+    "promptPurple": "#cba6f7",
+    "promptString": "#b4f9f8",
+
+    "selection": "#1e2f4f",
+    "errorPanel": "#3a1f2b",
+    "successPanel": "#1f3328",
+    "pendingPanel": "#1b2438"
+  },
+  "colors": {
+    "accent": "promptBlue",
+    "border": "border",
+    "borderAccent": "promptCyan",
+    "borderMuted": "borderMuted",
+    "success": "promptGreen",
+    "error": "promptRed",
+    "warning": "promptYellow",
+    "muted": "muted",
+    "dim": "dim",
+    "text": "text",
+    "thinkingText": "muted",
+
+    "selectedBg": "selection",
+    "userMessageBg": "surface",
+    "userMessageText": "text",
+    "customMessageBg": "surface",
+    "customMessageText": "text",
+    "customMessageLabel": "promptCyan",
+    "toolPendingBg": "pendingPanel",
+    "toolSuccessBg": "successPanel",
+    "toolErrorBg": "errorPanel",
+    "toolTitle": "promptBlue",
+    "toolOutput": "muted",
+
+    "mdHeading": "promptCyan",
+    "mdLink": "promptBlue",
+    "mdLinkUrl": "muted",
+    "mdCode": "promptGreen",
+    "mdCodeBlock": "text",
+    "mdCodeBlockBorder": "border",
+    "mdQuote": "muted",
+    "mdQuoteBorder": "border",
+    "mdHr": "borderMuted",
+    "mdListBullet": "promptOrange",
+
+    "toolDiffAdded": "promptGreen",
+    "toolDiffRemoved": "promptRed",
+    "toolDiffContext": "muted",
+
+    "syntaxComment": "#7f849c",
+    "syntaxKeyword": "promptRed",
+    "syntaxFunction": "promptPurple",
+    "syntaxVariable": "promptOrange",
+    "syntaxString": "promptString",
+    "syntaxNumber": "promptCyan",
+    "syntaxType": "promptGreen",
+    "syntaxOperator": "text",
+    "syntaxPunctuation": "dim",
+
+    "thinkingOff": "dim",
+    "thinkingMinimal": "muted",
+    "thinkingLow": "promptBlue",
+    "thinkingMedium": "promptCyan",
+    "thinkingHigh": "promptPurple",
+    "thinkingXhigh": "promptRed",
+
+    "bashMode": "promptYellow"
+  },
+  "export": {
+    "pageBg": "bg",
+    "cardBg": "panel",
+    "infoBg": "surface"
+  }
+}

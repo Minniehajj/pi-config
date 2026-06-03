@@ -1,0 +1,21 @@
+# Local/private pi state that must never be committed
+.pi/
+auth.json
+mcp-oauth/
+mcp-cache.json
+mcp-onboarding.json
+sessions/
+context-mode/
+intercom/
+run-history.jsonl
+extension-backups/
+bin/
+node_modules/
+npm/
+git/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+.env
+.env.*

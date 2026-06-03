@@ -1,0 +1,27 @@
+{
+  "notVendored": [
+    {
+      "path": "skills/mattpocock-skills",
+      "remote": "https://github.com/mattpocock/skills",
+      "rev": "0288510dd61ff6ef7c2003834082ab8f2387e80e"
+    },
+    {
+      "path": "extensions/pi-browser",
+      "remote": "https://github.com/larsderidder/pi-browser",
+      "rev": "0105d7a6b779f47bbe7ce41ea666e0c2da3a584e"
+    }
+  ],
+  "reason": "Large or third-party git checkouts are referenced here instead of vendored into this public config backup.",
+  "piPackages": [
+    "npm:pi-mcp-adapter",
+    "npm:pi-subagents",
+    "npm:pi-web-access",
+    "npm:pi-simplify",
+    "npm:@victor-software-house/pi-curated-themes",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@juicesharp/rpiv-btw",
+    "npm:context-mode",
+    "npm:@juicesharp/rpiv-todo",
+    "npm:pi-better-openai"
+  ]
+}

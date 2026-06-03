@@ -1,0 +1,28 @@
+{
+  "providers": {
+    "openai": {
+      "modelOverrides": {
+        "gpt-5.5": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000
+        }
+      }
+    },
+    "azure-openai-responses": {
+      "modelOverrides": {
+        "gpt-5.5": {
+          "contextWindow": 1050000,
+          "maxTokens": 128000
+        }
+      }
+    },
+    "openai-codex": {
+      "modelOverrides": {
+        "gpt-5.5": {
+          "contextWindow": 400000,
+          "maxTokens": 128000
+        }
+      }
+    }
+  }
+}

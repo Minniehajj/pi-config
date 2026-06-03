@@ -1,0 +1,36 @@
+{
+  "theme": "catppuccin-mocha-accessible",
+  "lastChangelogVersion": "0.78.0",
+  "defaultProvider": "openai",
+  "defaultModel": "gpt-5.5",
+  "defaultThinkingLevel": "medium",
+  "packages": [
+    "npm:pi-mcp-adapter",
+    "npm:pi-subagents",
+    "npm:pi-web-access",
+    "npm:pi-simplify",
+    "npm:@victor-software-house/pi-curated-themes",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@juicesharp/rpiv-btw",
+    "npm:context-mode",
+    "npm:@juicesharp/rpiv-todo",
+    "npm:pi-better-openai"
+  ],
+  "skills": [
+    "-skills/mattpocock-skills/skills/engineering/diagnose",
+    "-skills/mattpocock-skills/skills/engineering/grill-with-docs",
+    "-skills/mattpocock-skills/skills/engineering/improve-codebase-architecture",
+    "-skills/mattpocock-skills/skills/engineering/prototype",
+    "-skills/mattpocock-skills/skills/engineering/to-issues",
+    "-skills/mattpocock-skills/skills/engineering/to-prd",
+    "-skills/mattpocock-skills/skills/engineering/triage",
+    "-skills/mattpocock-skills/skills/engineering/zoom-out",
+    "-skills/mattpocock-skills/skills/productivity/caveman",
+    "-skills/mattpocock-skills/skills/productivity/grill-me",
+    "-skills/mattpocock-skills/skills/productivity/handoff"
+  ],
+  "hideThinkingBlock": true,
+  "enableInstallTelemetry": false,
+  "quietStartup": true,
+  "editorPaddingX": 1
+}
