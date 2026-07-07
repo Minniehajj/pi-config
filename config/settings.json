@@ -1,6 +1,6 @@
 {
   "theme": "catppuccin-mocha-accessible",
-  "lastChangelogVersion": "0.78.0",
+  "lastChangelogVersion": "0.80.3",
   "defaultProvider": "openai",
   "defaultModel": "gpt-5.5",
   "defaultThinkingLevel": "medium",
@@ -14,7 +14,9 @@
     "npm:@juicesharp/rpiv-btw",
     "npm:context-mode",
     "npm:@juicesharp/rpiv-todo",
-    "npm:pi-better-openai"
+    "npm:pi-better-openai",
+    "npm:pi-intercom",
+    "npm:pi-prompt-template-model"
   ],
   "skills": [
     "-skills/mattpocock-skills/skills/engineering/diagnose",
@@ -32,5 +34,11 @@
   "hideThinkingBlock": true,
   "enableInstallTelemetry": false,
   "quietStartup": true,
-  "editorPaddingX": 1
+  "editorPaddingX": 1,
+  "images": {
+    "blockImages": true
+  },
+  "warnings": {
+    "skillConflicts": false
+  }
 }

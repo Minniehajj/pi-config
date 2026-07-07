@@ -22,6 +22,8 @@
     "npm:@juicesharp/rpiv-btw",
     "npm:context-mode",
     "npm:@juicesharp/rpiv-todo",
-    "npm:pi-better-openai"
+    "npm:pi-better-openai",
+    "npm:pi-intercom",
+    "npm:pi-prompt-template-model"
   ]
 }
